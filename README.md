@@ -277,6 +277,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0704-binary-search](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -292,4 +293,12 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0509-fibonacci-number/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 <!---LeetCode Topics End-->
