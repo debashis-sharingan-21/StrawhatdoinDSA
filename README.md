@@ -277,6 +277,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0046-permutations](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -297,6 +298,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0046-permutations](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
 ## Bit Manipulation
