@@ -278,6 +278,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0046-permutations/) | Medium |
+| [0051-n-queens](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -299,6 +300,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0046-permutations/) | Medium |
+| [0051-n-queens](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
 ## Bit Manipulation
@@ -306,4 +308,8 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | ------- | ------- |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
