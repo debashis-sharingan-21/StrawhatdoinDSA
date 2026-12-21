@@ -240,11 +240,13 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0061-rotate-list](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0061-rotate-list/) | Medium |
+| [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0069-sqrtx](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0069-sqrtx/) | Easy |
+| [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
 | [0509-fibonacci-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -281,6 +283,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | [0051-n-queens](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
+| [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0704-binary-search/) | Easy |
