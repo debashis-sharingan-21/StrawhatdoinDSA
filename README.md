@@ -288,6 +288,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | [0051-n-queens](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
+| [0169-majority-element](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
@@ -298,6 +299,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0169-majority-element/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
 ## Sliding Window
@@ -328,5 +330,18 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0169-majority-element/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
