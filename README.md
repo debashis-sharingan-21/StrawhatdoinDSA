@@ -241,6 +241,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | [0005-longest-palindromic-substring](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0061-rotate-list](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0061-rotate-list/) | Medium |
 | [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
+| [0283-move-zeroes](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0283-move-zeroes/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -285,6 +286,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
 | [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0283-move-zeroes](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0875-koko-eating-bananas/) | Medium |
