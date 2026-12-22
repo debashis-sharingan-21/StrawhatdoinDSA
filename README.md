@@ -239,6 +239,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0061-rotate-list](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0061-rotate-list/) | Medium |
 | [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0283-move-zeroes/) | Easy |
@@ -280,6 +281,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0046-permutations](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
