@@ -249,6 +249,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | [0002-add-two-numbers](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0069-sqrtx](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -272,6 +273,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0069-sqrtx/) | Easy |
+| [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
 | [0704-binary-search](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Newton's Method
@@ -288,6 +290,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
 | [0189-rotate-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0189-rotate-array/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0704-binary-search/) | Easy |
@@ -296,6 +299,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -316,8 +320,13 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | ------- | ------- |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
+| [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0051-n-queens/) | Hard |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
