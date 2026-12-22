@@ -2,11 +2,10 @@ class Solution {
 public:
     int missingNumber(vector<int>& nums) {
         int n = nums.size();
-        int expected  = n*(n+1)/2;
-        int actual = 0;
+        int t = n;
         for(int i=0;i<nums.size();i++){
-            actual += nums[i];
+            t = t^i^nums[i];
         }
-        return expected - actual;
+        return t;
     }
 };
