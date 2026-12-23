@@ -286,6 +286,7 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | [0026-remove-duplicates-from-sorted-array](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0046-permutations](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0051-n-queens/) | Hard |
+| [0054-spiral-matrix](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0078-subsets](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0090-subsets-ii/) | Medium |
 | [0169-majority-element](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0169-majority-element/) | Easy |
@@ -344,4 +345,12 @@ The mission is simple: build consistency, sharpen problem-solving skills, and pr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0169-majority-element/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0054-spiral-matrix](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0054-spiral-matrix/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0054-spiral-matrix](https://github.com/debashis-sharingan-21/StrawhatdoinDSA/tree/main/0054-spiral-matrix/) | Medium |
 <!---LeetCode Topics End-->
